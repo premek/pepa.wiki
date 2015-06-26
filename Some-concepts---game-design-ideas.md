@@ -1,0 +1,46 @@
+This page is here to:
+
+1. Describe concept of original game I made when I was a kid :)
+1. Invent new ideas
+
+## Player's characteristics / indicators:
+* health / power
+* appearance / cleanliness
+* hunger ?
+* intelligence (?)
+
+## Actions
+* pick berries
+* sell berries
+ * price of the berries on the market changes in time
+* make marmalade
+* eat berries
+* rabbit
+ * find him
+ * fight him
+ * sell him
+ * eat him
+* sleep
+* bath
+* go to barber
+* roll around in mud :)
+* go to asylum (?)
+* go to bank
+ * deposit
+ * withdraw
+
+* buy stuff
+* get occupation
+
+## Inventory Items
+Things you can buy or just have them
+
+* house - wins the game but you can continue to play
+* cellphone
+* marmalade glasses
+* time machine
+* beard
+* clothes
+* hats
+* food and drinks
+* ...
