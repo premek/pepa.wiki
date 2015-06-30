@@ -3,6 +3,9 @@ This page is here to:
 1. Describe concept of original game I made when I was a kid :)
 1. Invent new ideas
 
+## System
+* Save / restore / continue
+
 ## Player's characteristics / indicators:
 * health / power
 * appearance / cleanliness
