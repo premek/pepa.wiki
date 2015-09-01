@@ -5,6 +5,8 @@ This page is here to:
 
 ## System
 * Save / restore / continue
+* settings (+ save settings)
+* Set language
 
 ## Player's characteristics / indicators:
 * health / power
