@@ -9,13 +9,20 @@ This page is here to:
 * Set language
 
 ## Player's characteristics / indicators:
-* health / power
-* appearance / cleanliness
+* ✓ health / power
+* ✓ appearance / cleanliness
 * hunger ?
 * intelligence (?)
+* fine-tune characteristics computation
+
+## Gameplay
+* Each turn, player can do any actions (below)
+* Picking berries or sleeping takes the player to next turn
+* Each turn, player is more tired (health decreases) and more dirty (appearance decreases)
 
 ## Actions
-* pick berries
+* ✓ pick berries
+ * graphics
 * sell berries
  * price of the berries on the market changes in time
 * make marmalade
@@ -26,6 +33,7 @@ This page is here to:
  * sell him
  * eat him
 * sleep
+  * can be robbed when sleeping outside
 * bath
 * go to barber
 * roll around in mud :)
