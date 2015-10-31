@@ -16,9 +16,9 @@ This page is here to:
 * fine-tune characteristics computation
 
 ## Gameplay
-* Each turn, player can do any actions (below)
-* Picking berries or sleeping takes the player to next turn
-* Each turn, player is more tired (health decreases) and more dirty (appearance decreases)
+* ✓ Each turn, player can do any actions (below)
+* ✓ Picking berries or sleeping takes the player to next turn
+* ✓ Each turn, player is more tired (health decreases) and more dirty (appearance decreases)
 
 ## Actions
 * ✓ pick berries
@@ -32,13 +32,13 @@ This page is here to:
  * fight him
  * sell him
  * eat him
-* sleep
+* ✓ sleep
   * can be robbed when sleeping outside
 * bath
 * go to barber
 * roll around in mud :)
 * go to asylum (?)
-* go to bank
+* ✓ go to bank
  * deposit
  * withdraw
 
