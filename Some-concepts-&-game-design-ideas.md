@@ -33,7 +33,7 @@ This page is here to:
  * sell him
  * eat him
 * ✓ sleep
-  * can be robbed when sleeping outside
+  * ✓ can be robbed when sleeping outside
 * bath
 * go to barber
 * roll around in mud :)
