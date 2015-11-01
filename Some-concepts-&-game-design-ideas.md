@@ -34,7 +34,7 @@ This page is here to:
  * eat him
 * ✓ sleep
   * ✓ can be robbed when sleeping outside
-* bath
+* ✓ bath
 * go to barber
 * roll around in mud :)
 * go to asylum (?)
