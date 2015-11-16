@@ -11,9 +11,6 @@ This page is here to:
 ## Player's characteristics / indicators:
 * ✓ health / power
 * ✓ appearance / cleanliness
-* hunger ?
-* intelligence (?)
-* fine-tune characteristics computation
 
 ## Gameplay
 * ✓ Each turn, player can do any actions (below)
@@ -22,7 +19,6 @@ This page is here to:
 
 ## Actions
 * ✓ pick berries
- * graphics
 * sell berries
  * price of the berries on the market changes in time
 * make marmalade
